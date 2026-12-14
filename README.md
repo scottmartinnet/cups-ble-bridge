@@ -115,14 +115,10 @@ with a Rongta RP425. Printers that use a protocol of their own over Bluetooth (m
 printers) and printers with no Mac driver won't work.
 
 **Why not just a CUPS printer driver or backend?**
-That was the first attempt. macOS won't let CUPS backends use Bluetooth: CoreBluetooth reports them as
+macOS won't let CUPS backends use Bluetooth: CoreBluetooth reports them as
 unauthorized, whether they run as `_lp` or as root, because they run outside the user's login session. So the
 Bluetooth part runs as a launchd agent in your session, which CUPS reaches through its standard `socket://`
 backend on localhost.
-
-**Does it run all the time?**
-No. macOS starts the background service when a job arrives, and it quits once idle. It connects to the printer
-only while sending a job.
 
 ## Advanced
 
