@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>io.github.scottmartinnet.cups-ble-bridge.agent</string>
+  <key>BundleProgram</key>
+  <string>Contents/MacOS/cups-ble-bridge</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>cups-ble-bridge</string>
+    <string>serve</string>
+  </array>
+  <key>AssociatedBundleIdentifiers</key>
+  <array>
+    <string>io.github.scottmartinnet.cups-ble-bridge</string>
+  </array>
+  <!-- One port per printer: Config.ports in Sources/Shared/Config.swift. -->
+  <key>Sockets</key>
+  <dict>
+    <key>Listeners</key>
+    <array>
+      <dict>
+        <key>SockNodeName</key>
+        <string>127.0.0.1</string>
+        <key>SockServiceName</key>
+        <string>9124</string>
+      </dict>
+      <dict>
+        <key>SockNodeName</key>
+        <string>127.0.0.1</string>
+        <key>SockServiceName</key>
+        <string>9125</string>
+      </dict>
+      <dict>
+        <key>SockNodeName</key>
+        <string>127.0.0.1</string>
+        <key>SockServiceName</key>
+        <string>9126</string>
+      </dict>
+      <dict>
+        <key>SockNodeName</key>
+        <string>127.0.0.1</string>
+        <key>SockServiceName</key>
+        <string>9127</string>
+      </dict>
+      <dict>
+        <key>SockNodeName</key>
+        <string>127.0.0.1</string>
+        <key>SockServiceName</key>
+        <string>9128</string>
+      </dict>
+      <dict>
+        <key>SockNodeName</key>
+        <string>127.0.0.1</string>
+        <key>SockServiceName</key>
+        <string>9129</string>
+      </dict>
+      <dict>
+        <key>SockNodeName</key>
+        <string>127.0.0.1</string>
+        <key>SockServiceName</key>
+        <string>9130</string>
+      </dict>
+      <dict>
+        <key>SockNodeName</key>
+        <string>127.0.0.1</string>
+        <key>SockServiceName</key>
+        <string>9131</string>
+      </dict>
+    </array>
+  </dict>
+</dict>
+</plist>
